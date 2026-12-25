@@ -110,3 +110,8 @@ dialog img{display:block;max-width:100%;max-height:70vh;margin:10px auto}
 .hero h1 .gold {
   color: #fff !important;
 }
+/* CV section card */
+.cv-card{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cv-card h3{margin-bottom:4px}
+.cv-card p:last-child{margin-bottom:0;color:var(--mute)}
+.cv-card .actions{margin:0;flex-shrink:0}
