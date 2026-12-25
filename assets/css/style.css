@@ -101,3 +101,12 @@ dialog img{display:block;max-width:100%;max-height:70vh;margin:10px auto}
 @media (max-width:600px){
   .about-card{justify-content:center;text-align:center;padding:24px 20px}
 }
+.hero h1 {
+  font-family: "Poppins", Inter, system-ui, sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+  color: #fff !important;
+}
+.hero h1 .gold {
+  color: #fff !important;
+}
