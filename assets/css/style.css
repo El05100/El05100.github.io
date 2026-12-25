@@ -91,3 +91,13 @@ dialog img{display:block;max-width:100%;max-height:70vh;margin:10px auto}
 .social-link{padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);font-size:.9rem}
 .social-link:hover{border-color:var(--acc);color:var(--acc)}
 .icon{width:18px;height:18px;flex-shrink:0}
+/* About profile card */
+.about-card{display:flex;align-items:center;gap:32px;background:#000;color:#fff;border:1px solid #222;border-radius:12px;padding:28px 32px;flex-wrap:wrap}
+.about-avatar{width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:50% 18%;background:#fff;flex-shrink:0}
+.about-info{display:flex;flex-direction:column;gap:12px;font-size:1.05rem}
+.about-info p{margin:0;color:#e8ecf2}
+.about-info b{color:#ffbd39;font-weight:600;margin-right:6px}
+
+@media (max-width:600px){
+  .about-card{justify-content:center;text-align:center;padding:24px 20px}
+}
