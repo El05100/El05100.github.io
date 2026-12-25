@@ -77,3 +77,17 @@ dialog img{display:block;max-width:100%;max-height:70vh;margin:10px auto}
   .hero-grid{display:block}article{break-inside:avoid}
 }
 .gal figure:only-child{max-width:640px}
+/* Profile photo in hero */
+.profile-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 20px}
+.profile-row .status{margin:0}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #ffb347;background:#17253d;flex-shrink:0}
+
+/* Contact icons and layout */
+.contact-list{display:flex;flex-direction:column;gap:12px;margin:14px 0 20px}
+.contact-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.contact-link,.social-link{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:500}
+.contact-link:hover span,.social-link:hover span{text-decoration:underline}
+.social-links{display:flex;flex-wrap:wrap;gap:14px 20px;margin-top:8px}
+.social-link{padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);font-size:.9rem}
+.social-link:hover{border-color:var(--acc);color:var(--acc)}
+.icon{width:18px;height:18px;flex-shrink:0}
