@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elham Yunus | CFD and Biomechanics Research</title>
+<meta name="description" content="Elham Yunus, mechanical engineering, CUET: CFD, two-way FSI of cerebral aneurysms, droplet impact and plate heat exchangers.">
+<meta name="author" content="Elham Yunus">
+<link rel="canonical" href="https://el05100.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://el05100.github.io/">
+<meta property="og:title" content="Elham Yunus | CFD and Biomechanics Research">
+<meta property="og:description" content="CFD, two-way FSI, droplet impact and heat exchanger research at CUET.">
+<meta property="og:image" content="https://el05100.github.io/assets/img/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Elham Yunus","url":"https://el05100.github.io/","email":"mailto:elhamyunus05100@gmail.com","affiliation":{"@type":"CollegeOrUniversity","name":"Chittagong University of Engineering & Technology"},"knowsAbout":["Computational fluid dynamics","Fluid-structure interaction","Hemodynamics","Heat transfer"],"sameAs":["https://scholar.google.com/citations?hl=en&user=FKZ_NBsAAAAJ","https://www.researchgate.net/profile/Elham-Yunus","https://www.linkedin.com/in/elham05100/","https://github.com/El05100","https://grabcad.com/elham.yunus-1"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar">
+  <nav class="w" aria-label="Main">
+    <a class="brand" href="#top">Elham Yunus</a>
+    <div class="links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#cad">CAD</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button id="theme" type="button" aria-label="Switch colour theme">◐</button>
+  </nav>
+</div>
+
+<header id="top" class="hero">
+  <div class="w hero-grid">
+    <div>
+      <p class="status">Seeking a PhD, research assistant or fully funded master’s position</p>
+      <h1>Elham Yunus</h1>
+      <p class="lead">I use computational fluid dynamics to study blood flow and vessel walls, droplet impact and heat transfer.</p>
+      <p class="meta">Mechanical Engineering, Chittagong University of Engineering &amp; Technology, Chattogram (UTC+6)</p>
+      <p class="actions">
+        <a class="btn primary" href="mailto:elhamyunus05100@gmail.com">Email me</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=FKZ_NBsAAAAJ">Google Scholar</a>
+        <a class="btn" href="https://www.linkedin.com/in/elham05100/">LinkedIn</a>
+        <!-- CV: save your file as assets/Elham-Yunus-CV.pdf, then remove these comment marks
+        <a class="btn" href="assets/Elham-Yunus-CV.pdf">Download CV</a>
+        -->
+      </p>
+    </div>
+    <figure>
+      <canvas id="flow" role="img" aria-label="Illustration of particles flowing past an aneurysm sac"></canvas>
+      <div class="toggles">
+        <button id="rigid" type="button" aria-pressed="false">Rigid wall</button>
+        <button id="soft" type="button" aria-pressed="true">Compliant wall</button>
+        <button id="pause" type="button" aria-pressed="false">Pause</button>
+      </div>
+      <figcaption>Illustration of my thesis question: how wall movement changes flow. Not simulation data.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main id="main">
+  <section class="w" aria-labelledby="focus-h">
+    <h2 id="focus-h">Research interests</h2>
+    <div class="cols">
+      <div class="tile"><h3>Computational fluid dynamics</h3><p>Numerical modelling and validation in ANSYS Fluent.</p></div>
+      <div class="tile"><h3>Biofluid mechanics</h3><p>Hemodynamics and two-way fluid–structure interaction.</p></div>
+      <div class="tile"><h3>Thermal and heat exchangers</h3><p>Heat transfer and pressure-drop tradeoffs.</p></div>
+    </div>
+  </section>
+
+  <section class="w" id="research">
+    <h2>Research</h2>
+    <article>
+      <p class="meta">Undergraduate thesis, ongoing</p>
+      <h3>Effect of Wall Compliance on Hemodynamics, Wall Mechanics and Platelet Accumulation Indicators in Bifurcation and Curved-Sac Cerebral Aneurysms: A Comparative Rigid-Wall and Two-Way FSI Study in ANSYS</h3>
+      <p>Compares rigid-wall and two-way FSI models in two aneurysm shapes.</p>
+      <ul class="tags"><li>ANSYS</li><li>Two-way FSI</li><li>Hemodynamics</li></ul>
+      <div class="gal">
+        <figure><img src="assets/img/aneurysm-mesh.jpg" alt="Triangular surface mesh of a curved vessel with a rounded aneurysm" width="706" height="455" loading="lazy"><figcaption>Surface mesh, curved-sac aneurysm.</figcaption></figure>
+        <figure><img src="assets/img/aneurysm-streamlines.jpg" alt="Velocity streamlines through a branching vessel with an aneurysm" width="1100" height="618" loading="lazy"><figcaption>Velocity streamlines, bifurcation aneurysm.</figcaption></figure>
+        <figure><img src="assets/img/aneurysm-pressure.jpg" alt="Pressure contour on a curved aneurysm model" width="1100" height="646" loading="lazy"><figcaption>Pressure contour, curved-sac aneurysm.</figcaption></figure>
+      </div>
+    </article>
+    <article>
+      <p class="meta">Research project</p>
+      <h3>Droplet impact simulation</h3>
+      <p>Water droplet impact on a liquid surface, compared with published experiments. CFD snapshots at 67.5 and 105.9 ms are shown beside experimental images at 65 and 105 ms (axisymmetric domain, 0.2 mm mesh).</p>
+      <ul class="tags"><li>CFD</li><li>Multiphase flow</li><li>Validation</li></ul>
+      <div class="gal">
+        <figure><img src="assets/img/droplet-comparison.jpg" alt="Simulated and photographed water surface after droplet impact at two times" width="514" height="640" loading="lazy"><figcaption>CFD compared with experiment. Experimental images: Manzello and Yang (2002), “An experimental study of a water droplet impinging on a liquid surface”.</figcaption></figure>
+        <figure><img src="assets/img/tin-droplet.jpg" alt="Deforming tin droplet shown by volume fraction contour" width="1100" height="669" loading="lazy"><figcaption>Volume fraction of a tin droplet.</figcaption></figure>
+      </div>
+    </article>
+  </section>
+
+  <section class="w" id="publications">
+    <h2>Publications</h2>
+    <article>
+      <p class="meta">ICMERE 2025, Chattogram. SciEn Conference Series: Engineering, vol. 4, 2026, pp. 434–438</p>
+      <h3>Numerical investigation and analysis on thermal-hydraulic characteristics of an elliptical embossment plate heat exchanger</h3>
+      <p>M. N. U. Antor, M. I. Ahamed, A. Hossen, S. M. F. U. Alam, <strong>E. Yunus</strong>, M. H. Rahman</p>
+      <div class="result"><span class="big">+98%</span><span>Rise in performance factor with embossment depth (about +35% with pitch).</span></div>
+      <p class="actions">
+        <a class="btn" href="https://doi.org/10.38032/scse.2026.4.192">DOI</a>
+        <a class="btn" href="https://scienpg.com/scs/index.php/engineering/article/download/scse.2026.4.192/pdf/398">PDF</a>
+        <button type="button" data-c="bib">Copy BibTeX</button>
+        <button type="button" data-c="ieee">Copy IEEE</button>
+        <button type="button" data-c="apa">Copy APA</button>
+      </p>
+      <details>
+        <summary>Study details</summary>
+        <p><b>My role:</b> worked on all parts of the study.</p>
+        <p><b>Setup:</b> ANSYS Fluent, realizable k–ε with enhanced wall functions, water, Re about 100–2000, polyhedral mesh.</p>
+        <p><b>Grid independence:</b> 1.02 million cells.</p>
+        <p><b>Findings:</b> Nusselt number rose and friction factor fell as depth and pitch increased.</p>
+      </details>
+      <div class="gal"><figure><img src="assets/img/phe-plates.jpg" alt="Stacked embossed plates and the fluid domains" width="808" height="512" loading="lazy"><figcaption>Elliptical plate assembly used in the simulation (from the paper).</figcaption></figure></div>
+    </article>
+  </section>
+
+  <section class="w" id="projects">
+    <h2>Projects</h2>
+    <article>
+      <p class="meta">Side project, web app</p>
+      <h3>Smart Whiteboard</h3>
+      <p>A whiteboard and note-taking web app for writing, drawing and visual lessons. Built with AI-assisted coding.</p>
+      <ul class="tags"><li>Infinite canvas</li><li>PDF support</li><li>Multiple pen styles</li><li>Shape assist</li><li>Scribble to erase</li><li>Folders and search</li><li>Countdowns</li></ul>
+      <p class="actions"><a class="btn" href="https://smartnotation.netlify.app">Open the app</a></p>
+      <div class="gal">
+        <figure><img src="assets/img/whiteboard-library.jpg" alt="Smart Whiteboard note library with folders, search and note thumbnails" width="1400" height="1050" loading="lazy"><figcaption>Note library with folders, favourites and search.</figcaption></figure>
+        <figure><img src="assets/img/whiteboard-pens.jpg" alt="Pen settings panel beside sample strokes of each pen style" width="1400" height="1050" loading="lazy"><figcaption>Pen styles, colours and writing aids.</figcaption></figure>
+        <figure><img src="assets/img/whiteboard-graphs.jpg" alt="Sine curve and parabola drawn on axes on the whiteboard" width="1400" height="1050" loading="lazy"><figcaption>Graphing functions on the canvas.</figcaption></figure>
+      </div>
+    </article>
+  </section>
+
+  <section class="w" id="cad">
+    <h2>CAD design</h2>
+    <div class="gal">
+      <figure><img src="assets/img/cad-v6-engine.jpg" alt="Rendered V6 engine with intake and exhaust piping" width="927" height="624" loading="lazy"><figcaption>V6 engine assembly.</figcaption></figure>
+      <figure><img src="assets/img/cad-dc-motor.jpg" alt="See-through render of a small DC motor" width="371" height="279" loading="lazy"><figcaption>DC motor.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="w" id="background">
+    <h2>Background</h2>
+    <h3>Education</h3>
+    <ol class="timeline">
+      <li><span class="meta">2022–2026</span><div><b>B.Sc. in Mechanical Engineering</b><br>Chittagong University of Engineering &amp; Technology (CUET). CGPA 3.69.</div></li>
+    </ol>
+    <h3>Experience</h3>
+    <ol class="timeline">
+      <li><span class="meta">2024–present</span><div><b>Marketing Executive</b><br>Bangladesh 3DExperience &amp; SOLIDWORKS User Group Network</div></li>
+      <li><span class="meta">2023–present</span><div><b>Academic team member</b><br>Bangladesh Physics Olympiad</div></li>
+      <li><span class="meta">2022–present</span><div><b>Home tutor</b></div></li>
+    </ol>
+    <h3>Software</h3>
+    <ul class="tags"><li>ANSYS Fluent</li><li>SOLIDWORKS</li><li>MATLAB</li></ul>
+    <h3>Certifications</h3>
+    <ul class="tags"><li>CSWA</li><li>SOLIDWORKS Additive Manufacturing Associate</li><li>SOLIDWORKS Electrical Design Associate</li><li>3DSwymer Associate</li></ul>
+  </section>
+
+  <section class="w" id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:elhamyunus05100@gmail.com">elhamyunus05100@gmail.com</a> <button type="button" data-c="mail">Copy email</button></p>
+    <p><a href="https://scholar.google.com/citations?hl=en&amp;user=FKZ_NBsAAAAJ">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Elham-Yunus">ResearchGate</a> · <a href="https://www.linkedin.com/in/elham05100/">LinkedIn</a> · <a href="https://github.com/El05100">GitHub</a> · <a href="https://grabcad.com/elham.yunus-1">GrabCAD</a></p>
+  </section>
+</main>
+
+<footer class="w meta">© 2026 Elham Yunus</footer>
+
+<dialog id="zoom" aria-label="Enlarged figure">
+  <form method="dialog"><button>Close</button></form>
+  <img alt="">
+  <p class="meta"></p>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
